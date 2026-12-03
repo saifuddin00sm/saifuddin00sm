@@ -1,5 +1,5 @@
 ### Hi there 👋, I'm Saif Uddin
-#### A professional Software Engineer | AI Engineer.
+#### Software Engineer | AI Engineer.
 
 I build production-grade full-stack web applications — and then extend them with AI features that actually ship. Five years of React, TypeScript and PostgreSQL underneath; LLM APIs, retrieval and agent workflows on top.
 
